@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rawat Properties — Bilingual Real Estate Website
+
+Static bilingual (English / Hindi) website for **Rawat Properties (Regd.)**, a real estate agency in Burari, Delhi.
+
+## Features
+
+- English and Hindi with locale routing (`/en`, `/hi`)
+- Property listings with client-side filters (type, sale/rent)
+- Property detail pages with WhatsApp and call buttons
+- About and Contact pages with Google Maps embed
+- Fully static — no database or server required
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) — redirects to `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+This generates a static site in the `out/` folder. Deploy that folder to Vercel, Netlify, or any static host.
 
-To learn more about Next.js, take a look at the following resources:
+## Adding or Updating Properties
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Edit [`src/data/properties.json`](src/data/properties.json). Each property needs:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Field | Description |
+|-------|-------------|
+| `id` | URL slug (e.g. `3bhk-flat-burari`) |
+| `titleEn` / `titleHi` | Title in English and Hindi |
+| `descriptionEn` / `descriptionHi` | Description in both languages |
+| `propertyType` | `PLOT`, `FLAT`, `SHOP`, `GODOWN`, `AGRICULTURAL`, or `COMMERCIAL` |
+| `listingType` | `SALE` or `RENT` |
+| `price` | Number (INR; monthly for rent) |
+| `area` | e.g. `"1200 sq ft"` |
+| `location` | e.g. `"Burari, Delhi"` |
+| `images` | Array of paths under `public/` (e.g. `"/properties/photo.jpg"`) |
+| `featured` | `true` to show on homepage |
 
-## Deploy on Vercel
+Add images to `public/properties/`, then rebuild and redeploy.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Updating Business Info
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Edit [`src/data/business.ts`](src/data/business.ts) for phone numbers, address, and WhatsApp.
+
+## Updating UI Text
+
+Edit [`messages/en.json`](messages/en.json) and [`messages/hi.json`](messages/hi.json) for navigation labels, page copy, and buttons.
+
+## Contact (from business card)
+
+- **Owner:** D.S. Rawat
+- **Phone:** 9810873604, 8448026434
+- **Address:** Gali No. 17, A/2-Block, West Sant Nagar, Near Hanuman Mandir, Burari, Delhi-110084
+
+## Tech Stack
+
+- Next.js 16 (App Router, static export)
+- TypeScript
+- Tailwind CSS
+- next-intl
+# PropertyApp
