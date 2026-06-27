@@ -25,7 +25,20 @@ Open [http://localhost:3000](http://localhost:3000) — redirects to `/en`.
 npm run build
 ```
 
-This generates a static site in the `out/` folder. Deploy that folder to Vercel, Netlify, or any static host.
+This generates a static site in the `out/` folder.
+
+## Deploy to Netlify or Vercel (via GitHub)
+
+Connect your GitHub repo — both platforms pick up settings from the config files in this project:
+
+| Platform | Config file | Build command | Publish directory |
+|----------|-------------|---------------|-------------------|
+| Netlify | [`netlify.toml`](netlify.toml) | `npm run build` | `out` |
+| Vercel | [`vercel.json`](vercel.json) | `npm run build` | `out` |
+
+Both redirect `/` → `/en/` automatically.
+
+**Important:** Push all project files to GitHub before deploying. Netlify/Vercel only build what is in the repo.
 
 ## Adding or Updating Properties
 
@@ -66,4 +79,3 @@ Edit [`messages/en.json`](messages/en.json) and [`messages/hi.json`](messages/hi
 - TypeScript
 - Tailwind CSS
 - next-intl
-# PropertyApp

@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "title": "Rawat Properties (Regd.) | Real Estate in Burari, Delhi",
+    "description": "Sale, purchase and renting of plots, flats, shops, godowns, agricultural land and commercial plots in Burari, Delhi. Contact D.S. Rawat."
+  },
+  "nav": {
+    "home": "Home",
+    "properties": "Properties",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Your Trusted Property Partner in Burari",
+    "subtitle": "Sale, Purchase & Renting — On Commission Base",
+    "cta": "View Properties",
+    "contact": "Contact Us"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Complete real estate solutions for Burari and nearby areas",
+    "sale": "Property Sale",
+    "saleDesc": "Find the right buyer for your property with our local expertise.",
+    "purchase": "Property Purchase",
+    "purchaseDesc": "We help you find plots, flats, shops and more within your budget.",
+    "rent": "Renting",
+    "rentDesc": "Residential and commercial properties available for rent.",
+    "commission": "On Commission Base",
+    "commissionDesc": "Transparent dealings with no hidden charges."
+  },
+  "propertyTypes": {
+    "title": "Property Types We Deal In",
+    "PLOT": "Plot",
+    "FLAT": "Flat",
+    "SHOP": "Shop",
+    "GODOWN": "Godown",
+    "AGRICULTURAL": "Agricultural Land",
+    "COMMERCIAL": "Commercial Plot"
+  },
+  "listingType": {
+    "SALE": "For Sale",
+    "RENT": "For Rent"
+  },
+  "featured": {
+    "title": "Featured Properties",
+    "viewAll": "View All Properties",
+    "viewDetails": "View Details"
+  },
+  "properties": {
+    "title": "All Properties",
+    "subtitle": "Browse available properties in Burari and nearby areas",
+    "filterType": "Property Type",
+    "filterListing": "Listing Type",
+    "all": "All",
+    "noResults": "No properties match your filters.",
+    "area": "Area",
+    "location": "Location",
+    "price": "Price",
+    "interested": "Interested in this property?",
+    "whatsapp": "Chat on WhatsApp",
+    "call": "Call Now"
+  },
+  "about": {
+    "title": "About Rawat Properties",
+    "subtitle": "Registered real estate agency serving Burari, Delhi",
+    "ownerTitle": "Meet D.S. Rawat",
+    "ownerDesc": "D.S. Rawat is the founder of Rawat Properties (Regd.), a trusted name in Burari for property sale, purchase and renting. With deep local knowledge and a commitment to transparent dealings, we help families and businesses find the right property on a commission basis.",
+    "whyTitle": "Why Choose Us",
+    "why1": "Local expertise in Burari and West Sant Nagar",
+    "why2": "Wide range: plots, flats, shops, godowns & agricultural land",
+    "why3": "Transparent commission-based service",
+    "why4": "Personal guidance from enquiry to deal closure"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Visit our office or reach us by phone / WhatsApp",
+    "address": "Office Address",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "hours": "Office Hours",
+    "hoursValue": "Mon – Sat: 10:00 AM – 7:00 PM",
+    "mapTitle": "Find Us on Map"
+  },
+  "footer": {
+    "tagline": "Sale, Purchase & Renting — On Commission Base",
+    "rights": "All rights reserved."
+  },
+  "whatsapp": {
+    "label": "Chat on WhatsApp",
+    "message": "Hello, I am interested in properties listed on your website."
+  }
+}
