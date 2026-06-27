@@ -15,6 +15,17 @@
     "cta": "View Properties",
     "contact": "Contact Us"
   },
+  "stats": {
+    "experience": "Years Experience",
+    "clients": "Happy Clients",
+    "types": "Property Types"
+  },
+  "cta": {
+    "title": "Ready to Find Your Perfect Property?",
+    "subtitle": "Contact D.S. Rawat today for personalized guidance on sale, purchase or rent in Burari.",
+    "whatsapp": "WhatsApp Us",
+    "contact": "Get in Touch"
+  },
   "services": {
     "title": "Our Services",
     "subtitle": "Complete real estate solutions for Burari and nearby areas",
@@ -51,6 +62,8 @@
     "filterType": "Property Type",
     "filterListing": "Listing Type",
     "all": "All",
+    "countOne": "property",
+    "countMany": "properties",
     "noResults": "No properties match your filters.",
     "area": "Area",
     "location": "Location",

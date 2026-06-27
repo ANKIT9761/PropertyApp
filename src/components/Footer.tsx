@@ -33,7 +33,7 @@ export default async function Footer() {
         </div>
       </div>
       <div className="border-t border-green-800 px-4 py-4 text-center text-xs text-green-200">
-        © {year} {business.name}. {t("rights")}
+        © <span suppressHydrationWarning>{year}</span> {business.name}. {t("rights")}
       </div>
     </footer>
   );
