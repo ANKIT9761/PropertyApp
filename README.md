@@ -6,6 +6,7 @@ Static bilingual (English / Hindi) website for **Rawat Properties (Regd.)**, a r
 
 - English and Hindi with locale routing (`/en`, `/hi`)
 - Property listings with client-side filters (type, sale/rent)
+- Property photo gallery with fullscreen slideshow lightbox
 - Property detail pages with WhatsApp and call buttons
 - About and Contact pages with Google Maps embed
 - Fully static — no database or server required
@@ -58,6 +59,24 @@ Edit [`src/data/properties.json`](src/data/properties.json). Each property needs
 | `featured` | `true` to show on homepage |
 
 Add images to `public/properties/`, then rebuild and redeploy.
+
+## Adding Gallery Photos
+
+The photo gallery lives at `/en/gallery` and `/hi/gallery`.
+
+1. Add JPEG files to [`public/gallery/`](public/gallery/)
+2. Add an entry to [`src/data/gallery.json`](src/data/gallery.json):
+
+| Field | Description |
+|-------|-------------|
+| `id` | Unique ID (e.g. `photo-11`) |
+| `src` | Path under public (e.g. `"/gallery/11.jpeg"`) |
+| `titleEn` / `titleHi` | Caption shown in slideshow |
+| `altEn` / `altHi` | Accessibility alt text |
+
+3. Rebuild and redeploy
+
+Visitors can click any thumbnail to open a fullscreen slideshow with arrow keys, swipe, and prev/next buttons.
 
 ## Updating Business Info
 

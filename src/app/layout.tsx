@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import { ExtensionCleanupScript } from "@/components/ExtensionCleanupScript";
 import "./globals.css";
 
 const geist = Geist({
@@ -16,5 +17,14 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return children;
+  return (
+    <html className={`${geist.variable} h-full`} suppressHydrationWarning>
+      <head suppressHydrationWarning>
+        <ExtensionCleanupScript />
+      </head>
+      <body className="min-h-full flex flex-col antialiased" suppressHydrationWarning>
+        {children}
+      </body>
+    </html>
+  );
 }

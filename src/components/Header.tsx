@@ -24,6 +24,7 @@ export default function Header() {
   const links = [
     { href: "/", label: t("home") },
     { href: "/properties", label: t("properties") },
+    { href: "/gallery", label: t("gallery") },
     { href: "/about", label: t("about") },
     { href: "/contact", label: t("contact") },
   ] as const;

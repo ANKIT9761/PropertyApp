@@ -6,6 +6,7 @@ import PropertyTypesSection from "@/components/PropertyTypesSection";
 import CTABanner from "@/components/CTABanner";
 import PropertyCard from "@/components/PropertyCard";
 import FadeIn from "@/components/motion/FadeIn";
+import GalleryTeaser from "@/components/GalleryTeaser";
 import { getFeaturedProperties } from "@/lib/properties";
 
 type Props = {
@@ -23,6 +24,7 @@ export default async function HomePage({ params }: Props) {
       <HomeHero />
       <ServiceSection />
       <PropertyTypesSection />
+      <GalleryTeaser />
       <section className="mx-auto max-w-6xl px-4 py-20">
         <FadeIn className="mb-10 flex items-end justify-between gap-4">
           <h2 className="text-3xl font-bold text-green-900">{t("title")}</h2>

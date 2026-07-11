@@ -6,6 +6,7 @@
   "nav": {
     "home": "Home",
     "properties": "Properties",
+    "gallery": "Gallery",
     "about": "About",
     "contact": "Contact"
   },
@@ -55,6 +56,16 @@
     "title": "Featured Properties",
     "viewAll": "View All Properties",
     "viewDetails": "View Details"
+  },
+  "gallery": {
+    "title": "Property Photos",
+    "subtitle": "Real photos from properties in Burari and nearby areas",
+    "viewPhoto": "View photo",
+    "viewAll": "View All Photos",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "photoOf": "Photo {current} of {total}"
   },
   "properties": {
     "title": "All Properties",

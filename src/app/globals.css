@@ -78,6 +78,19 @@ body {
   animation: marquee 30s linear infinite;
 }
 
+@keyframes slideshow-progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.slideshow-progress {
+  animation: slideshow-progress 4s linear forwards;
+}
+
 .glass {
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(12px);

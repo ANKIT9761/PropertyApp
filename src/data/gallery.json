@@ -1,0 +1,82 @@
+[
+  {
+    "id": "photo-1",
+    "src": "/gallery/1.jpeg",
+    "titleEn": "Property Entrance",
+    "titleHi": "संपत्ति का प्रवेश द्वार",
+    "altEn": "Gated entrance with potted plants",
+    "altHi": "गमले के साथ गेटेड प्रवेश"
+  },
+  {
+    "id": "photo-2",
+    "src": "/gallery/2.jpeg",
+    "titleEn": "Master Bedroom",
+    "titleHi": "मास्टर बेडरूम",
+    "altEn": "Master bedroom with floral bedspread",
+    "altHi": "फ्लोरल बेडस्प्रेड वाला मास्टर बेडरूम"
+  },
+  {
+    "id": "photo-3",
+    "src": "/gallery/3.jpeg",
+    "titleEn": "Living Area",
+    "titleHi": "बैठक क्षेत्र",
+    "altEn": "Spacious living room interior",
+    "altHi": "विशाल बैठक कक्ष का आंतरिक दृश्य"
+  },
+  {
+    "id": "photo-4",
+    "src": "/gallery/4.jpeg",
+    "titleEn": "Bedroom",
+    "titleHi": "शयनकक्ष",
+    "altEn": "Bedroom with natural lighting",
+    "altHi": "प्राकृतिक रोशनी वाला शयनकक्ष"
+  },
+  {
+    "id": "photo-5",
+    "src": "/gallery/5.jpeg",
+    "titleEn": "Modular Kitchen",
+    "titleHi": "मॉड्यूलर किचन",
+    "altEn": "Modern modular kitchen with marble backsplash",
+    "altHi": "मार्बल बैकस्प्लैश वाला आधुनिक मॉड्यूलर किचन"
+  },
+  {
+    "id": "photo-6",
+    "src": "/gallery/6.jpeg",
+    "titleEn": "Kitchen & Dining",
+    "titleHi": "किचन और डाइनिंग",
+    "altEn": "Kitchen and dining area view",
+    "altHi": "किचन और डाइनिंग क्षेत्र का दृश्य"
+  },
+  {
+    "id": "photo-7",
+    "src": "/gallery/7.jpeg",
+    "titleEn": "Interior Hallway",
+    "titleHi": "आंतरिक हॉलवे",
+    "altEn": "Interior hallway and passage",
+    "altHi": "आंतरिक हॉलवे और गलियारा"
+  },
+  {
+    "id": "photo-8",
+    "src": "/gallery/8.jpeg",
+    "titleEn": "Washroom",
+    "titleHi": "वॉशरूम",
+    "altEn": "Washroom with tiled flooring",
+    "altHi": "टाइल फर्श वाला वॉशरूम"
+  },
+  {
+    "id": "photo-9",
+    "src": "/gallery/9.jpeg",
+    "titleEn": "Hall View",
+    "titleHi": "हॉल का दृश्य",
+    "altEn": "Hall view of the property",
+    "altHi": "संपत्ति का हॉल दृश्य"
+  },
+  {
+    "id": "photo-10",
+    "src": "/gallery/10.jpeg",
+    "titleEn": "Staircase & Flooring",
+    "titleHi": "सीढ़ी और फर्श",
+    "altEn": "Wooden-pattern staircase with stainless steel railing",
+    "altHi": "स्टेनलेस स्टील रेलिंग वाली लकड़ी पैटर्न सीढ़ी"
+  }
+]

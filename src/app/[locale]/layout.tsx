@@ -2,18 +2,12 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import MotionProvider from "@/components/MotionProvider";
+import HtmlLangSync from "@/components/HtmlLangSync";
 import { routing } from "@/i18n/routing";
-import "../globals.css";
-
-const geist = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
 
 type Props = {
   children: React.ReactNode;
@@ -49,17 +43,16 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${geist.variable} h-full`} suppressHydrationWarning>
-      <body className="min-h-full flex flex-col antialiased" suppressHydrationWarning>
-        <NextIntlClientProvider messages={messages}>
-          <MotionProvider>
-            <Header />
-            <main className="flex-1">{children}</main>
-            <Footer />
-            <WhatsAppButton />
-          </MotionProvider>
-        </NextIntlClientProvider>
-      </body>
-    </html>
+    <div lang={locale} className="flex min-h-full flex-col" suppressHydrationWarning>
+      <NextIntlClientProvider messages={messages}>
+        <HtmlLangSync />
+        <MotionProvider>
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
+          <WhatsAppButton />
+        </MotionProvider>
+      </NextIntlClientProvider>
+    </div>
   );
 }
