@@ -5,11 +5,6 @@
       "description": "Rawat Properties (Regd.) — trusted real estate agent in Burari, Delhi. Sale, purchase & rent of plots, flats, shops, godowns & agricultural land. Call 9810873604.",
       "keywords": "Rawat Properties, Rawat Properties Burari, properties in Burari, real estate Burari Delhi, property dealer Burari"
     },
-    "properties": {
-      "title": "Properties in Burari Delhi | Rawat Properties",
-      "description": "Browse properties for sale and rent in Burari, Delhi. Plots, flats, shops and godowns listed by Rawat Properties. Contact D.S. Rawat at 9810873604.",
-      "keywords": "properties in Burari, property for sale Burari, rent property Burari, Rawat Properties listings"
-    },
     "gallery": {
       "title": "Property Photos Burari | Rawat Properties Gallery",
       "description": "View real property photos in Burari, Delhi from Rawat Properties. Flats, kitchens, bedrooms and more. Visit our office near Hanuman Mandir.",
@@ -22,18 +17,12 @@
     },
     "contact": {
       "title": "Contact Rawat Properties Burari | D.S. Rawat",
-      "description": "Contact Rawat Properties in Burari, Delhi. Office near Hanuman Mandir, West Sant Nagar. Phone: 9810873604, 8448026434. WhatsApp available.",
+      "description": "Contact Rawat Properties in Burari, Delhi. Office near Hanuman Mandir, West Sant Nagar. Phone: 9810873604, 8448026434. Email: rawattt001@gmail.com. WhatsApp available.",
       "keywords": "contact Rawat Properties, Rawat Properties phone, property agent Burari contact"
-    },
-    "propertyDetail": {
-      "title": "{name} | Rawat Properties Burari",
-      "description": "{name} — listed by Rawat Properties in Burari, Delhi. Contact D.S. Rawat at 9810873604 for sale, purchase or rent.",
-      "keywords": "Rawat Properties Burari, property Burari Delhi, real estate Burari"
     }
   },
   "nav": {
     "home": "Home",
-    "properties": "Properties",
     "gallery": "Gallery",
     "about": "About",
     "contact": "Contact"
@@ -41,7 +30,7 @@
   "hero": {
     "title": "Your Trusted Property Partner in Burari",
     "subtitle": "Sale, Purchase & Renting in Burari, Delhi — On Commission Base",
-    "cta": "View Properties",
+    "cta": "View Gallery",
     "contact": "Contact Us"
   },
   "stats": {
@@ -76,15 +65,6 @@
     "AGRICULTURAL": "Agricultural Land",
     "COMMERCIAL": "Commercial Plot"
   },
-  "listingType": {
-    "SALE": "For Sale",
-    "RENT": "For Rent"
-  },
-  "featured": {
-    "title": "Featured Properties",
-    "viewAll": "View All Properties",
-    "viewDetails": "View Details"
-  },
   "gallery": {
     "title": "Property Photos",
     "subtitle": "Real photos from properties in Burari and nearby areas",
@@ -94,22 +74,6 @@
     "previous": "Previous",
     "next": "Next",
     "photoOf": "Photo {current} of {total}"
-  },
-  "properties": {
-    "title": "All Properties",
-    "subtitle": "Browse available properties in Burari and nearby areas",
-    "filterType": "Property Type",
-    "filterListing": "Listing Type",
-    "all": "All",
-    "countOne": "property",
-    "countMany": "properties",
-    "noResults": "No properties match your filters.",
-    "area": "Area",
-    "location": "Location",
-    "price": "Price",
-    "interested": "Interested in this property?",
-    "whatsapp": "Chat on WhatsApp",
-    "call": "Call Now"
   },
   "about": {
     "title": "About Rawat Properties",
@@ -124,9 +88,10 @@
   },
   "contact": {
     "title": "Contact Us",
-    "subtitle": "Visit our office or reach us by phone / WhatsApp",
+    "subtitle": "Visit our office or reach us by phone, email, or WhatsApp",
     "address": "Office Address",
     "phone": "Phone",
+    "email": "Email",
     "whatsapp": "WhatsApp",
     "hours": "Office Hours",
     "hoursValue": "Mon – Sat: 10:00 AM – 7:00 PM",
@@ -139,6 +104,6 @@
   },
   "whatsapp": {
     "label": "Chat on WhatsApp",
-    "message": "Hello, I am interested in properties listed on your website."
+    "message": "Hello, I am interested in your real estate services in Burari."
   }
 }

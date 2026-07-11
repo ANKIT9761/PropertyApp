@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
-  <rect width="800" height="500" fill="#f97316" opacity="0.15"/>
-  <rect x="200" y="120" width="400" height="280" fill="#1a5c2e" opacity="0.2" rx="8"/>
-  <polygon points="400,60 160,160 640,160" fill="#f97316" opacity="0.6"/>
-  <rect x="280" y="220" width="80" height="100" fill="#1a5c2e" opacity="0.4" rx="4"/>
-  <rect x="440" y="220" width="80" height="100" fill="#1a5c2e" opacity="0.4" rx="4"/>
-  <text x="400" y="450" text-anchor="middle" fill="#1a5c2e" font-family="Arial" font-size="24" font-weight="bold">Flat</text>
-</svg>

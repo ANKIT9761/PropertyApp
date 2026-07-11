@@ -5,9 +5,7 @@ Static bilingual (English / Hindi) website for **Rawat Properties (Regd.)**, a r
 ## Features
 
 - English and Hindi with locale routing (`/en`, `/hi`)
-- Property listings with client-side filters (type, sale/rent)
 - Property photo gallery with fullscreen slideshow lightbox
-- Property detail pages with WhatsApp and call buttons
 - About and Contact pages with Google Maps embed
 - Fully static — no database or server required
 
@@ -41,25 +39,6 @@ Both redirect `/` → `/en/` automatically.
 
 **Important:** Push all project files to GitHub before deploying. Netlify/Vercel only build what is in the repo.
 
-## Adding or Updating Properties
-
-Edit [`src/data/properties.json`](src/data/properties.json). Each property needs:
-
-| Field | Description |
-|-------|-------------|
-| `id` | URL slug (e.g. `3bhk-flat-burari`) |
-| `titleEn` / `titleHi` | Title in English and Hindi |
-| `descriptionEn` / `descriptionHi` | Description in both languages |
-| `propertyType` | `PLOT`, `FLAT`, `SHOP`, `GODOWN`, `AGRICULTURAL`, or `COMMERCIAL` |
-| `listingType` | `SALE` or `RENT` |
-| `price` | Number (INR; monthly for rent) |
-| `area` | e.g. `"1200 sq ft"` |
-| `location` | e.g. `"Burari, Delhi"` |
-| `images` | Array of paths under `public/` (e.g. `"/properties/photo.jpg"`) |
-| `featured` | `true` to show on homepage |
-
-Add images to `public/properties/`, then rebuild and redeploy.
-
 ## Adding Gallery Photos
 
 The photo gallery lives at `/en/gallery` and `/hi/gallery`.
@@ -90,6 +69,7 @@ Edit [`messages/en.json`](messages/en.json) and [`messages/hi.json`](messages/hi
 
 - **Owner:** D.S. Rawat
 - **Phone:** 9810873604, 8448026434
+- **Email:** rawattt001@gmail.com
 - **Address:** Gali No. 17, A/2-Block, West Sant Nagar, Near Hanuman Mandir, Burari, Delhi-110084
 
 ## SEO & Google Discoverability
@@ -122,7 +102,7 @@ After deploy, verify:
 2. Add property: `https://rawatproperties.in`
 3. Verify ownership (HTML tag, DNS, or file upload)
 4. Submit sitemap: `https://rawatproperties.in/sitemap.xml`
-5. Request indexing for the homepage (`/en`) and properties page (`/en/properties`)
+5. Request indexing for the homepage (`/en`) and gallery page (`/en/gallery`)
 
 ### Google Business Profile (critical for local/map results)
 

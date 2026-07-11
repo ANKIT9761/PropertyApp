@@ -15,6 +15,10 @@ export const metadata: Metadata = {
     default: siteConfig.name,
     template: `%s`,
   },
+  icons: {
+    icon: siteConfig.logo,
+    apple: siteConfig.logo,
+  },
 };
 
 export default function RootLayout({

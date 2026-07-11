@@ -34,6 +34,17 @@ export default function ContactContent() {
       ),
     },
     {
+      title: t("email"),
+      content: (
+        <a
+          href={`mailto:${business.email}`}
+          className="text-lg font-semibold text-orange-600 transition hover:translate-x-1 hover:text-orange-700"
+        >
+          {business.email}
+        </a>
+      ),
+    },
+    {
       title: t("whatsapp"),
       content: (
         <a

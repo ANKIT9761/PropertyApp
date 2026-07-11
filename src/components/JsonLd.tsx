@@ -11,6 +11,7 @@ export default function JsonLd() {
       "Registered real estate agency in Burari, Delhi offering sale, purchase and renting of plots, flats, shops, godowns and agricultural land.",
     url: siteConfig.url,
     telephone: `+91-${business.phones[0]}`,
+    email: business.email,
     image: `${siteConfig.url}${siteConfig.ogImage}`,
     address: {
       "@type": "PostalAddress",

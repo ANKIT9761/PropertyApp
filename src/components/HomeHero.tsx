@@ -1,11 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import FadeIn from "@/components/motion/FadeIn";
-import { useMounted } from "@/hooks/useMounted";
 
 const HERO_BG =
   "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1920&q=80";
@@ -13,7 +11,6 @@ const HERO_BG =
 export default function HomeHero() {
   const t = useTranslations("hero");
   const tStats = useTranslations("stats");
-  const mounted = useMounted();
 
   const stats = [
     { value: "15+", label: tStats("experience") },
@@ -49,7 +46,7 @@ export default function HomeHero() {
           <FadeIn delay={0.35}>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/properties"
+                href="/gallery"
                 className="group relative overflow-hidden rounded-xl bg-orange-500 px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-orange-900/30 transition hover:bg-orange-400"
               >
                 <span className="relative z-10">{t("cta")}</span>
@@ -81,19 +78,9 @@ export default function HomeHero() {
         </div>
 
         <FadeIn direction="left" delay={0.3} className="relative mx-auto w-full max-w-md md:mx-0">
-          {mounted ? (
-            <motion.div
-              className="animate-float relative aspect-[4/5] overflow-hidden rounded-3xl border-4 border-white/20 shadow-2xl"
-              whileHover={{ scale: 1.02 }}
-              transition={{ type: "spring", stiffness: 300 }}
-            >
-              <OfficeImage />
-            </motion.div>
-          ) : (
-            <div className="animate-float relative aspect-[4/5] overflow-hidden rounded-3xl border-4 border-white/20 shadow-2xl">
-              <OfficeImage />
-            </div>
-          )}
+          <div className="animate-float relative aspect-[4/5] overflow-hidden rounded-3xl border-4 border-white/20 shadow-2xl transition-transform hover:scale-[1.02]">
+            <OfficeImage />
+          </div>
         </FadeIn>
       </div>
     </section>

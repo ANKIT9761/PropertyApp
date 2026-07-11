@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
 import { siteConfig, absoluteUrl } from "./site";
 
-type PageKey =
-  | "home"
-  | "properties"
-  | "gallery"
-  | "about"
-  | "contact"
-  | "propertyDetail";
+type PageKey = "home" | "gallery" | "about" | "contact";
 
 type BuildMetadataOptions = {
   locale: string;
@@ -27,7 +21,6 @@ export function buildPageMetadata({
   ogTitle,
 }: BuildMetadataOptions): Metadata {
   const canonical = absoluteUrl(`/${locale}${path === "/" ? "" : path}`);
-  const otherLocale = locale === "en" ? "hi" : "en";
   const pathSuffix = path === "/" ? "" : path;
 
   return {
@@ -84,33 +77,16 @@ export async function getPageMetadata(
   getTranslations: (opts: {
     locale: string;
     namespace: string;
-  }) => Promise<Translator>,
-  extra?: { propertyTitle?: string; propertyPath?: string }
+  }) => Promise<Translator>
 ): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "metadata" });
 
   const paths: Record<PageKey, string> = {
     home: "/",
-    properties: "/properties",
     gallery: "/gallery",
     about: "/about",
     contact: "/contact",
-    propertyDetail: extra?.propertyPath ?? "/properties",
   };
-
-  if (page === "propertyDetail" && extra?.propertyTitle) {
-    const title = t("propertyDetail.title", { name: extra.propertyTitle });
-    const description = t("propertyDetail.description", {
-      name: extra.propertyTitle,
-    });
-    return buildPageMetadata({
-      locale,
-      path: extra.propertyPath ?? "/properties",
-      title,
-      description,
-      keywords: t("propertyDetail.keywords").split(",").map((k) => k.trim()),
-    });
-  }
 
   const title = t(`${page}.title`);
   const description = t(`${page}.description`);

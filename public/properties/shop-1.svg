@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
-  <rect width="800" height="500" fill="#f97316" opacity="0.15"/>
-  <rect x="180" y="140" width="440" height="260" fill="#1a5c2e" opacity="0.25" rx="4"/>
-  <rect x="220" y="180" width="120" height="140" fill="#f97316" opacity="0.3" rx="2"/>
-  <rect x="380" y="180" width="120" height="140" fill="#f97316" opacity="0.3" rx="2"/>
-  <rect x="540" y="180" width="40" height="220" fill="#1a5c2e" opacity="0.4"/>
-  <text x="400" y="450" text-anchor="middle" fill="#1a5c2e" font-family="Arial" font-size="24" font-weight="bold">Shop</text>
-</svg>

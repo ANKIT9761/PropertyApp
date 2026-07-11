@@ -1,17 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
 import { Link, usePathname } from "@/i18n/navigation";
 import { useTranslations, useLocale } from "next-intl";
-import { useMounted } from "@/hooks/useMounted";
 import LanguageToggle from "./LanguageToggle";
+import BrandLogo from "./BrandLogo";
 
 export default function Header() {
   const t = useTranslations("nav");
   const locale = useLocale();
   const pathname = usePathname();
-  const mounted = useMounted();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -23,7 +21,6 @@ export default function Header() {
 
   const links = [
     { href: "/", label: t("home") },
-    { href: "/properties", label: t("properties") },
     { href: "/gallery", label: t("gallery") },
     { href: "/about", label: t("about") },
     { href: "/contact", label: t("contact") },
@@ -38,20 +35,8 @@ export default function Header() {
   const inner = (
     <>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <Link href="/" className="group flex items-center gap-2">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-orange-500 to-orange-600 text-white shadow-md shadow-orange-200 transition group-hover:scale-105">
-            <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden>
-              <path d="M12 3L2 12h3v8h6v-5h2v5h6v-8h3L12 3z" />
-            </svg>
-          </span>
-          <div className="leading-tight">
-            <p className="text-sm font-bold text-green-900 transition group-hover:text-orange-600">
-              Rawat Properties
-            </p>
-            <p className="text-xs text-green-700">
-              {locale === "hi" ? "(पंजीकृत)" : "(Regd.)"}
-            </p>
-          </div>
+        <Link href="/" className="group flex items-center">
+          <BrandLogo locale={locale} variant="header" />
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">
@@ -96,18 +81,5 @@ export default function Header() {
     </>
   );
 
-  if (!mounted) {
-    return <header className={headerClass}>{inner}</header>;
-  }
-
-  return (
-    <motion.header
-      className={headerClass}
-      initial={{ y: -80 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-    >
-      {inner}
-    </motion.header>
-  );
+  return <header className={headerClass}>{inner}</header>;
 }

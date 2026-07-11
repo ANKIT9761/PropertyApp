@@ -1,16 +1,18 @@
-import { getTranslations } from "next-intl/server";
+import { getTranslations, getLocale } from "next-intl/server";
 import { business } from "@/data/business";
+import BrandLogo from "@/components/BrandLogo";
 
 export default async function Footer() {
   const t = await getTranslations("footer");
+  const locale = await getLocale();
   const year = new Date().getFullYear();
 
   return (
     <footer className="mt-auto bg-green-900 text-green-50">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
         <div>
-          <p className="text-lg font-bold text-white">{business.name}</p>
-          <p className="mt-2 text-sm text-green-100">{t("tagline")}</p>
+          <BrandLogo locale={locale} variant="footer" className="group" />
+          <p className="mt-3 text-sm text-green-100">{t("tagline")}</p>
           <p className="mt-2 text-sm text-green-200">{t("localSeo")}</p>
         </div>
         <div>
@@ -25,6 +27,12 @@ export default async function Footer() {
                 +91 {phone}
               </a>
             ))}
+            <a
+              href={`mailto:${business.email}`}
+              className="mt-2 block hover:text-orange-300"
+            >
+              {business.email}
+            </a>
           </p>
         </div>
         <div>

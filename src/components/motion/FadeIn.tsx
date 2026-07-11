@@ -2,7 +2,6 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { ReactNode } from "react";
-import { useMounted } from "@/hooks/useMounted";
 
 type FadeInProps = {
   children: ReactNode;
@@ -27,11 +26,10 @@ export default function FadeIn({
   direction = "up",
   duration = 0.55,
 }: FadeInProps) {
-  const mounted = useMounted();
   const reduceMotion = useReducedMotion();
   const offset = offsets[direction];
 
-  if (!mounted || reduceMotion) {
+  if (reduceMotion) {
     return <div className={className}>{children}</div>;
   }
 
@@ -57,10 +55,9 @@ export function StaggerContainer({
   className?: string;
   stagger?: number;
 }) {
-  const mounted = useMounted();
   const reduceMotion = useReducedMotion();
 
-  if (!mounted || reduceMotion) {
+  if (reduceMotion) {
     return <div className={className}>{children}</div>;
   }
 
@@ -87,9 +84,9 @@ export function StaggerItem({
   children: ReactNode;
   className?: string;
 }) {
-  const mounted = useMounted();
+  const reduceMotion = useReducedMotion();
 
-  if (!mounted) {
+  if (reduceMotion) {
     return <div className={className}>{children}</div>;
   }
 

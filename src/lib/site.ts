@@ -2,6 +2,7 @@ export const siteConfig = {
   url: "https://rawatproperties.in",
   name: "Rawat Properties (Regd.)",
   shortName: "Rawat Properties",
+  logo: "/logo.svg",
   locale: "en_IN",
   ogImage: "/og-image.jpg",
   geo: {
