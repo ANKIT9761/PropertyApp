@@ -1,7 +1,35 @@
 {
   "metadata": {
-    "title": "Rawat Properties (Regd.) | Real Estate in Burari, Delhi",
-    "description": "Sale, purchase and renting of plots, flats, shops, godowns, agricultural land and commercial plots in Burari, Delhi. Contact D.S. Rawat."
+    "home": {
+      "title": "Rawat Properties Burari | Plots, Flats & Shops for Sale & Rent",
+      "description": "Rawat Properties (Regd.) — trusted real estate agent in Burari, Delhi. Sale, purchase & rent of plots, flats, shops, godowns & agricultural land. Call 9810873604.",
+      "keywords": "Rawat Properties, Rawat Properties Burari, properties in Burari, real estate Burari Delhi, property dealer Burari"
+    },
+    "properties": {
+      "title": "Properties in Burari Delhi | Rawat Properties",
+      "description": "Browse properties for sale and rent in Burari, Delhi. Plots, flats, shops and godowns listed by Rawat Properties. Contact D.S. Rawat at 9810873604.",
+      "keywords": "properties in Burari, property for sale Burari, rent property Burari, Rawat Properties listings"
+    },
+    "gallery": {
+      "title": "Property Photos Burari | Rawat Properties Gallery",
+      "description": "View real property photos in Burari, Delhi from Rawat Properties. Flats, kitchens, bedrooms and more. Visit our office near Hanuman Mandir.",
+      "keywords": "property photos Burari, Rawat Properties gallery, real estate photos Delhi"
+    },
+    "about": {
+      "title": "About Rawat Properties | Real Estate Agent in Burari",
+      "description": "Learn about Rawat Properties (Regd.), a registered real estate agency in Burari, Delhi led by D.S. Rawat. Local expertise since years in property sale, purchase & rent.",
+      "keywords": "About Rawat Properties, real estate agent Burari, D.S. Rawat property dealer"
+    },
+    "contact": {
+      "title": "Contact Rawat Properties Burari | D.S. Rawat",
+      "description": "Contact Rawat Properties in Burari, Delhi. Office near Hanuman Mandir, West Sant Nagar. Phone: 9810873604, 8448026434. WhatsApp available.",
+      "keywords": "contact Rawat Properties, Rawat Properties phone, property agent Burari contact"
+    },
+    "propertyDetail": {
+      "title": "{name} | Rawat Properties Burari",
+      "description": "{name} — listed by Rawat Properties in Burari, Delhi. Contact D.S. Rawat at 9810873604 for sale, purchase or rent.",
+      "keywords": "Rawat Properties Burari, property Burari Delhi, real estate Burari"
+    }
   },
   "nav": {
     "home": "Home",
@@ -12,7 +40,7 @@
   },
   "hero": {
     "title": "Your Trusted Property Partner in Burari",
-    "subtitle": "Sale, Purchase & Renting — On Commission Base",
+    "subtitle": "Sale, Purchase & Renting in Burari, Delhi — On Commission Base",
     "cta": "View Properties",
     "contact": "Contact Us"
   },
@@ -87,7 +115,7 @@
     "title": "About Rawat Properties",
     "subtitle": "Registered real estate agency serving Burari, Delhi",
     "ownerTitle": "Meet D.S. Rawat",
-    "ownerDesc": "D.S. Rawat is the founder of Rawat Properties (Regd.), a trusted name in Burari for property sale, purchase and renting. With deep local knowledge and a commitment to transparent dealings, we help families and businesses find the right property on a commission basis.",
+    "ownerDesc": "Rawat Properties is a registered real estate agency in Burari, Delhi. D.S. Rawat is the founder, a trusted name in Burari for property sale, purchase and renting. With deep local knowledge and a commitment to transparent dealings, we help families and businesses find the right property on a commission basis.",
     "whyTitle": "Why Choose Us",
     "why1": "Local expertise in Burari and West Sant Nagar",
     "why2": "Wide range: plots, flats, shops, godowns & agricultural land",
@@ -106,6 +134,7 @@
   },
   "footer": {
     "tagline": "Sale, Purchase & Renting — On Commission Base",
+    "localSeo": "Real estate in Burari, Delhi — plots, flats, shops & more",
     "rights": "All rights reserved."
   },
   "whatsapp": {

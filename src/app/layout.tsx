@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import { ExtensionCleanupScript } from "@/components/ExtensionCleanupScript";
+import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
 const geist = Geist({
@@ -9,7 +10,11 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Rawat Properties",
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: siteConfig.name,
+    template: `%s`,
+  },
 };
 
 export default function RootLayout({

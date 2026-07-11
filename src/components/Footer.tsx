@@ -11,6 +11,7 @@ export default async function Footer() {
         <div>
           <p className="text-lg font-bold text-white">{business.name}</p>
           <p className="mt-2 text-sm text-green-100">{t("tagline")}</p>
+          <p className="mt-2 text-sm text-green-200">{t("localSeo")}</p>
         </div>
         <div>
           <p className="font-semibold text-white">{business.owner}</p>

@@ -6,3 +6,10 @@
   from = "/"
   to = "/en/"
   status = 302
+
+# Redirect www to apex domain (configure rawatproperties.in as primary in Netlify dashboard)
+[[redirects]]
+  from = "https://www.rawatproperties.in/*"
+  to = "https://rawatproperties.in/:splat"
+  status = 301
+  force = true

@@ -1,10 +1,17 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import ImageGallery from "@/components/ImageGallery";
 import { galleryPhotos } from "@/lib/gallery";
+import { getPageMetadata } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
 };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  return getPageMetadata(locale, "gallery", getTranslations);
+}
 
 export default async function GalleryPage({ params }: Props) {
   const { locale } = await params;

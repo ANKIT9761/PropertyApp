@@ -92,6 +92,59 @@ Edit [`messages/en.json`](messages/en.json) and [`messages/hi.json`](messages/hi
 - **Phone:** 9810873604, 8448026434
 - **Address:** Gali No. 17, A/2-Block, West Sant Nagar, Near Hanuman Mandir, Burari, Delhi-110084
 
+## SEO & Google Discoverability
+
+The site is configured for local search terms like **Rawat Properties**, **Rawat Properties Burari**, and **properties in Burari**.
+
+### What is included in the code
+
+- Per-page titles, descriptions, and keywords (English + Hindi)
+- Canonical URLs and hreflang alternates (`/en`, `/hi`)
+- Open Graph / Twitter cards with default preview image (`public/og-image.jpg`)
+- `sitemap.xml` and `robots.txt` (generated at build time)
+- JSON-LD structured data (`RealEstateAgent` / `LocalBusiness`) on home and contact pages
+
+After deploy, verify:
+
+- [https://rawatproperties.in/sitemap.xml](https://rawatproperties.in/sitemap.xml)
+- [https://rawatproperties.in/robots.txt](https://rawatproperties.in/robots.txt)
+
+### Domain setup (Netlify / Vercel)
+
+1. Add **rawatproperties.in** as a custom domain in your hosting dashboard
+2. Point DNS to Netlify or Vercel (A/CNAME records as instructed by the host)
+3. Enable HTTPS
+4. Set **rawatproperties.in** as the primary domain (redirect `www` and any `*.netlify.app` / `*.vercel.app` URLs to it)
+
+### Google Search Console (required)
+
+1. Go to [search.google.com/search-console](https://search.google.com/search-console)
+2. Add property: `https://rawatproperties.in`
+3. Verify ownership (HTML tag, DNS, or file upload)
+4. Submit sitemap: `https://rawatproperties.in/sitemap.xml`
+5. Request indexing for the homepage (`/en`) and properties page (`/en/properties`)
+
+### Google Business Profile (critical for local/map results)
+
+1. Create or claim a listing for **Rawat Properties** at the Burari office address
+2. Add phone numbers, business hours (Mon–Sat 10:00–19:00), website URL, and photos from the gallery
+3. Set category: **Real Estate Agency**
+4. Keep name, address, and phone (NAP) consistent with the website
+
+This is the main driver for appearing in Google Maps and the local "map pack" for searches like "properties in Burari".
+
+### Bing Webmaster Tools (optional)
+
+Submit the same sitemap at [bing.com/webmasters](https://www.bing.com/webmasters).
+
+### Expected timeline
+
+| Action | When results may appear |
+|--------|-------------------------|
+| Deploy SEO changes + submit sitemap | 1–2 weeks for indexing |
+| Google Business Profile verified | 2–4 weeks for local/map results |
+| Consistent NAP across the web | Helps long-term local trust |
+
 ## Tech Stack
 
 - Next.js 16 (App Router, static export)

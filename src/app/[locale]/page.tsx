@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import HomeHero from "@/components/HomeHero";
@@ -7,11 +8,18 @@ import CTABanner from "@/components/CTABanner";
 import PropertyCard from "@/components/PropertyCard";
 import FadeIn from "@/components/motion/FadeIn";
 import GalleryTeaser from "@/components/GalleryTeaser";
+import JsonLd from "@/components/JsonLd";
 import { getFeaturedProperties } from "@/lib/properties";
+import { getPageMetadata } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
 };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  return getPageMetadata(locale, "home", getTranslations);
+}
 
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;
@@ -21,6 +29,7 @@ export default async function HomePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd />
       <HomeHero />
       <ServiceSection />
       <PropertyTypesSection />
