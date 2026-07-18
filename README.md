@@ -68,9 +68,10 @@ Edit [`messages/en.json`](messages/en.json) and [`messages/hi.json`](messages/hi
 ## Contact (from business card)
 
 - **Owner:** D.S. Rawat
-- **Phone:** 9810873604, 8448026434
+- **Phone:** 9810873604
 - **Email:** rawattt001@gmail.com
-- **Address:** Gali No. 17, A/2-Block, West Sant Nagar, Near Hanuman Mandir, Burari, Delhi-110084
+- **Address:** House No. 2, Gali No. 17, A-2 Block, West Sant Nagar, Near Hanuman Mandir, Burari, Delhi-110084
+- **Map:** [Google Maps](https://maps.app.goo.gl/1sUAfTrDAvUAPyxi8?g_st=iw)
 
 ## SEO & Google Discoverability
 

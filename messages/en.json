@@ -17,7 +17,7 @@
     },
     "contact": {
       "title": "Contact Rawat Properties Burari | D.S. Rawat",
-      "description": "Contact Rawat Properties in Burari, Delhi. Office near Hanuman Mandir, West Sant Nagar. Phone: 9810873604, 8448026434. Email: rawattt001@gmail.com. WhatsApp available.",
+      "description": "Contact Rawat Properties in Burari, Delhi. Office near Hanuman Mandir, West Sant Nagar. Phone: 9810873604. Email: rawattt001@gmail.com. WhatsApp available.",
       "keywords": "contact Rawat Properties, Rawat Properties phone, property agent Burari contact"
     }
   },
@@ -95,7 +95,8 @@
     "whatsapp": "WhatsApp",
     "hours": "Office Hours",
     "hoursValue": "Mon – Sat: 10:00 AM – 7:00 PM",
-    "mapTitle": "Find Us on Map"
+    "mapTitle": "Find Us on Map",
+    "openMap": "Open in Google Maps"
   },
   "footer": {
     "tagline": "Sale, Purchase & Renting — On Commission Base",

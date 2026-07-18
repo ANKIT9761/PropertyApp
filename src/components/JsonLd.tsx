@@ -16,7 +16,7 @@ export default function JsonLd() {
     address: {
       "@type": "PostalAddress",
       streetAddress:
-        "Gali No. 17, A/2-Block, West Sant Nagar, Near Hanuman Mandir",
+        "House No. 2, Gali No. 17, A-2 Block, West Sant Nagar, Near Hanuman Mandir",
       addressLocality: "Burari",
       addressRegion: "Delhi",
       postalCode: "110084",

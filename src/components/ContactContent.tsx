@@ -14,7 +14,14 @@ export default function ContactContent() {
     {
       title: t("address"),
       content: (
-        <p className="leading-relaxed text-green-700">{business.address}</p>
+        <a
+          href={business.mapUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="leading-relaxed text-green-700 transition hover:text-orange-600"
+        >
+          {business.address}
+        </a>
       ),
     },
     {
@@ -84,7 +91,7 @@ export default function ContactContent() {
 
         <FadeIn direction="left" delay={0.2}>
           <h2 className="mb-4 font-semibold text-green-900">{t("mapTitle")}</h2>
-          <div className="overflow-hidden rounded-2xl border border-green-100 shadow-xl transition hover:shadow-2xl">
+          <div className="relative overflow-hidden rounded-2xl border border-green-100 shadow-xl transition hover:shadow-2xl">
             <iframe
               title="Rawat Properties location"
               src={mapSrc}
@@ -95,7 +102,22 @@ export default function ContactContent() {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
+            <a
+              href={business.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute inset-0 z-10"
+              aria-label={t("openMap")}
+            />
           </div>
+          <a
+            href={business.mapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 inline-block text-sm font-semibold text-orange-600 transition hover:text-orange-700"
+          >
+            {t("openMap")} →
+          </a>
         </FadeIn>
       </div>
     </div>
